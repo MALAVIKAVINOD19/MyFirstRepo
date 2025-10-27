@@ -1,0 +1,9 @@
+def fibonacci_series(n):
+    fib = [0, 1]  # Starting values
+    while len(fib) < n:
+        fib.append(fib[-1] + fib[-2])
+    return fib[:n]
+
+# Example usage:
+terms = int(input("Enter the number of terms: "))
+print("Fibonacci Series:", fibonacci_series(terms))
