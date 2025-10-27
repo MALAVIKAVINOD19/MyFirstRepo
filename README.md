@@ -1,2 +1,3 @@
 # MyFirstRepo
-Heyy 
+My first GitHub repository
+
